@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-gcgb9lsx\main.py", line 4, in <module>
+    if s[i]<s[i+1]:
+       ^
+NameError: name 's' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-b3js86rq\main.py", line 4, in <module>
+    if s[i]<s[i+1]:
+       ^
+NameError: name 's' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5c738ims\main.py", line 4, in <module>
+    if s[i]<s[i+1]:
+       ^
+NameError: name 's' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-f6_gmn2b\main.py", line 4, in <module>
+    if s[i]<s[i+1]:
+       ^
+NameError: name 's' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-c4z7fdb4\main.py", line 4, in <module>
+    if s[i]<s[i+1]:
+       ^
+NameError: name 's' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ecjw3jo5\main.py", line 4, in <module>
+    if s[i]<s[i+1]:
+       ^
+NameError: name 's' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-e33ft6xw\main.py", line 4, in <module>
+    if s[i]<s[i+1]:
+       ^
+NameError: name 's' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-e7e6q4rg\main.py", line 4, in <module>
+    if s[i]<s[i+1]:
+       ^
+NameError: name 's' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-mi4baky1\main.py", line 4, in <module>
+    if s[i]<s[i+1]:
+       ^
+NameError: name 's' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2lbcn32d\main.py", line 4, in <module>
+    if s[i]<s[i+1]:
+       ^
+NameError: name 's' is not defined

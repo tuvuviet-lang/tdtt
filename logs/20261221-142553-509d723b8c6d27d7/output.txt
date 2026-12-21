@@ -1,0 +1,4 @@
+=== #1 ===
+Nhap so nguyen duong
+=== #2 ===
+1 2

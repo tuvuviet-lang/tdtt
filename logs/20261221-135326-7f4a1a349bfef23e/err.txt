@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-z2fz02bp\main.py", line 10, in <module>
+    print(f"{f2} {dem}")
+             ^^
+NameError: name 'f2' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-s2jb2zab\main.py", line 10, in <module>
+    print(f"{f2} {dem}")
+             ^^
+NameError: name 'f2' is not defined
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2001lbs1\main.py", line 10, in <module>
+    print(f"{f2} {dem}")
+             ^^
+NameError: name 'f2' is not defined
+=== #22 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-48ds0p2r\main.py", line 10, in <module>
+    print(f"{f2} {dem}")
+             ^^
+NameError: name 'f2' is not defined

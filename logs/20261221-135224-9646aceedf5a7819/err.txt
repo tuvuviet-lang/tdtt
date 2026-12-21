@@ -1,0 +1,6 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-1lwzowcd\main.py", line 10, in <module>
+    print(f"{f2} {dem}")
+             ^^
+NameError: name 'f2' is not defined

@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2s8b6k0k\main.py", line 10
+    print(f"{f2} {dem}")
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-scdh7lac\main.py", line 10
+    print(f"{f2} {dem}")
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-hxx9d536\main.py", line 10
+    print(f"{f2} {dem}")
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-b5galiv6\main.py", line 10
+    print(f"{f2} {dem}")
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-_kr_uhb9\main.py", line 10
+    print(f"{f2} {dem}")
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-i2utu6pj\main.py", line 10
+    print(f"{f2} {dem}")
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-1qs23_vk\main.py", line 10
+    print(f"{f2} {dem}")
+                        ^
+IndentationError: unindent does not match any outer indentation level

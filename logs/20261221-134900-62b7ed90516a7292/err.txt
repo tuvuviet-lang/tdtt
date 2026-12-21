@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ghj0y_9i\main.py", line 4, in <module>
+    while f2<=n:
+              ^
+NameError: name 'n' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-jd5gp9l2\main.py", line 4, in <module>
+    while f2<=n:
+              ^
+NameError: name 'n' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-e9apie9e\main.py", line 4, in <module>
+    while f2<=n:
+              ^
+NameError: name 'n' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0ca2gm0f\main.py", line 4, in <module>
+    while f2<=n:
+              ^
+NameError: name 'n' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-lxe0foaj\main.py", line 4, in <module>
+    while f2<=n:
+              ^
+NameError: name 'n' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-zgpay9pr\main.py", line 4, in <module>
+    while f2<=n:
+              ^
+NameError: name 'n' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-wvb2gu2n\main.py", line 4, in <module>
+    while f2<=n:
+              ^
+NameError: name 'n' is not defined

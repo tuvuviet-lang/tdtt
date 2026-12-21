@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ugxtx95e\main.py", line 3, in <module>
+    dem+=2
+    ^^^
+NameError: name 'dem' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-6uif21mr\main.py", line 3, in <module>
+    dem+=2
+    ^^^
+NameError: name 'dem' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0wiefhk5\main.py", line 3, in <module>
+    dem+=2
+    ^^^
+NameError: name 'dem' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-oy4pt8q3\main.py", line 3, in <module>
+    dem+=2
+    ^^^
+NameError: name 'dem' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-w7c7l9l9\main.py", line 3, in <module>
+    dem+=2
+    ^^^
+NameError: name 'dem' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ip63whbf\main.py", line 3, in <module>
+    dem+=2
+    ^^^
+NameError: name 'dem' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-gy02z7y4\main.py", line 3, in <module>
+    dem+=2
+    ^^^
+NameError: name 'dem' is not defined

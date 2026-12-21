@@ -1,0 +1,48 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-oz9b9p4_\main.py", line 7, in <module>
+    if tong==n:
+       ^^^^
+NameError: name 'tong' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-kr6q_qfl\main.py", line 7, in <module>
+    if tong==n:
+       ^^^^
+NameError: name 'tong' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-9w8bmw7p\main.py", line 7, in <module>
+    if tong==n:
+       ^^^^
+NameError: name 'tong' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-6cprydma\main.py", line 7, in <module>
+    if tong==n:
+       ^^^^
+NameError: name 'tong' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-k05p3bxy\main.py", line 7, in <module>
+    if tong==n:
+       ^^^^
+NameError: name 'tong' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-c4kf7wts\main.py", line 7, in <module>
+    if tong==n:
+       ^^^^
+NameError: name 'tong' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ebrh1v8c\main.py", line 7, in <module>
+    if tong==n:
+       ^^^^
+NameError: name 'tong' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ohq63jwd\main.py", line 7, in <module>
+    if tong==n:
+       ^^^^
+NameError: name 'tong' is not defined

@@ -1,0 +1,6 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-lebyx3zl\main.py", line 9, in <module>
+    dem+=1
+    ^^^
+NameError: name 'dem' is not defined

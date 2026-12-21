@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-92agkrie\main.py", line 4, in <module>
+    if n[i]<n[i+1]:
+            ~^^^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ok9qkg1b\main.py", line 4, in <module>
+    if n[i]<n[i+1]:
+       ~^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-jq8c_cmi\main.py", line 4, in <module>
+    if n[i]<n[i+1]:
+       ~^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-bj6v44x7\main.py", line 4, in <module>
+    if n[i]<n[i+1]:
+       ~^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-xl40wt50\main.py", line 4, in <module>
+    if n[i]<n[i+1]:
+       ~^^^
+IndexError: list index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-l37ou2iv\main.py", line 4, in <module>
+    if n[i]<n[i+1]:
+       ~^^^
+IndexError: list index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ikz7id6y\main.py", line 4, in <module>
+    if n[i]<n[i+1]:
+       ~^^^
+IndexError: list index out of range
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-iumkmg36\main.py", line 4, in <module>
+    if n[i]<n[i+1]:
+       ~^^^
+IndexError: list index out of range
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-3ifxefij\main.py", line 4, in <module>
+    if n[i]<n[i+1]:
+       ~^^^
+IndexError: list index out of range
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-_htqt7kf\main.py", line 4, in <module>
+    if n[i]<n[i+1]:
+       ~^^^
+IndexError: list index out of range

@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ps79oinh\main.py", line 11
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'if' statement on line 10
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-aefv1mab\main.py", line 11
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'if' statement on line 10
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-vlym66i1\main.py", line 11
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'if' statement on line 10
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-rqcbu_ve\main.py", line 11
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'if' statement on line 10
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2zrxoi9f\main.py", line 11
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'if' statement on line 10
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-mgbktui1\main.py", line 11
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'if' statement on line 10
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-bcybzf2d\main.py", line 11
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'if' statement on line 10

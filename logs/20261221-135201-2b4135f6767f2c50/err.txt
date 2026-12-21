@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-7n0ogyzy\main.py", line 8
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'while' statement on line 7
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-w8cnzqr0\main.py", line 8
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'while' statement on line 7
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-tg8zymn9\main.py", line 8
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'while' statement on line 7
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-4ejlaqvx\main.py", line 8
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'while' statement on line 7
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-b3tjrpvi\main.py", line 8
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'while' statement on line 7
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5stnhpmq\main.py", line 8
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'while' statement on line 7
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-654_uslu\main.py", line 8
+    f1,f2=f2,f1+f2
+    ^^
+IndentationError: expected an indented block after 'while' statement on line 7
